@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+app/build/
+.gradle/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment & local config
+.env
+.env.*
+!.env.example
+local.properties
+
+# OS / Editor
+.DS_Store
+Thumbs.db
